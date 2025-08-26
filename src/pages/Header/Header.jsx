@@ -1,3 +1,4 @@
+import { ModeToggle } from "@/layout.tsx/ModeToggle";
 import React, { useState, useEffect } from "react";
 import {
   FaHome,

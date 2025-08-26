@@ -6,7 +6,6 @@ import Meteors from "@/components/ui/meteors";
 import PortfolioPage from "@/pages/About/About";
 import SparklesText from "@/components/ui/sparkles-text";
 import { FlipWords } from "@/components/ui/flip-words";
-import { AiOutlineDownload } from "react-icons/ai";
 
 // Grid Background - Replacing the HexagonBackground
 const GridBackground = () => {
@@ -223,7 +222,7 @@ const profile = {
               {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 animate__animated animate__fadeInUp animate__delay-2s">
                 {/* View Projects Button */}
-                <a
+                {/* <a
                   href="https://github.com/SumsulArifin"
                   className="group relative inline-flex items-center justify-center gap-3 bg-gradient-to-r from-blue-500 to-teal-400 p-0.5 rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-[0_0_2rem_-0.5rem_#60A5FA]"
                 >
@@ -233,7 +232,7 @@ const profile = {
                       <i className="fas fa-arrow-right transform transition-all duration-300 group-hover:translate-x-1"></i>
                     </span>
                   </span>
-                </a>
+                </a> */}
 
                 {/* Contact Button */}
               

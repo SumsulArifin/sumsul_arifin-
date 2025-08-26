@@ -4,47 +4,48 @@ import { useRef, useEffect } from "react";
 import PropTypes from "prop-types";
 
 const projects = [
+ 
   {
+    title: "Tour Management System",
+    description:
+      "A dynamic tour booking and management platform built with React and Tailwind CSS. Features include destination listings, booking forms, tour package management, and payment mode.",
+    src: "tree.jpg",
+    link: "https://i.postimg.cc/66HYfCGm/Casssspture.jpg",
+    color: "#8f89ff",
+    // githubLink: "https://github.com/SumsulArifin/Backend",
+    liveLink: "https://tour-management-system-frontend-omega.vercel.app/",
+  },
+   {
     title: "Digital Wallet Backend System",
     description:
       "A robust and secure backend for a digital wallet platform built with Node.js, Express, and MongoDB. Features include role-based access control (RBAC), modular architecture, user authentication, email verification, transaction management, and RESTful API endpoints. Ideal for financial applications requiring scalability and data protection.",
 
     src: "digital.JPG",
-     link: "https://i.postimg.cc/Y9Z54zPM/digital.jpg",
+    link: "https://i.postimg.cc/1zJq1rPx/Casssssspture.jpg",
     color: "#5196fd",
-    githubLink: "https://github.com/SumsulArifin/Digital-Wallet--Backend",
-    liveLink: "https://digital-wallet-backend-iota.vercel.app/",
+    // githubLink: "https://github.com/SumsulArifin/Digital-Wallet--Backend",
+    liveLink: "https://digital-wallet-iota.vercel.app/",
   },
-{
-  title: "Tour Management System",
-  description:
-    "A dynamic tour booking and management platform built with React and Tailwind CSS. Features include destination listings, booking forms, tour package management, and payment mode.",
-  src: "tree.jpg",
-  link: "https://i.postimg.cc/BQMCMnq1/tour.jpg",
-  color: "#8f89ff",
-  githubLink: "https://github.com/SumsulArifin/Backend",
-  liveLink: "https://backend-gamma-opal-49.vercel.app/",
-},
+  {
+    title: "Office Management System",
+    description:
+      "An enterprise-grade office management system built with Java Spring Boot, Spring Security, Angular, and MySQL. It includes features like employee management, task tracking, authentication, and role-based access control to streamline internal operations efficiently.",
+    src: "house.jpg",
+    link: "https://i.postimg.cc/C1SZ3b7M/images.jpg",
+    color: "#ed649e",
+    // githubLink: "https://github.com/SumsulArifin/Final_ProjectGMS",
+
+  },
   {
     title: "Golf Beyond",
     description:
-        "A modern news portal built with React and Tailwind CSS, focused on golf-related content. Features include dynamic article rendering, category-based browsing, responsive layout, and smooth user experience for reading and exploring golf news.",
-   src: "water.jpg",
-    link: "https://i.postimg.cc/JnV3GyQS/golf.jpg",
+      "A modern news portal built with React and Tailwind CSS, focused on golf-related content. Features include dynamic article rendering, category-based browsing, responsive layout, and smooth user experience for reading and exploring golf news.",
+    src: "water.jpg",
+    link: "https://i.postimg.cc/Z5XQFpXS/gggJPG.jpg",
     color: "#fff",
-  
-    liveLink: "https://nimble-kitsune-7c126e.netlify.app/",
-  },
-{
-  title: "Office Management System",
-  description:
-    "An enterprise-grade office management system built with Java Spring Boot, Spring Security, Angular, and MySQL. It includes features like employee management, task tracking, authentication, and role-based access control to streamline internal operations efficiently.",
-  src: "house.jpg",
-  link: "https://i.postimg.cc/C1SZ3b7M/images.jpg",
-  color: "#ed649e",
-  githubLink: "https://github.com/SumsulArifin/Final_ProjectGMS",
- 
-}
+
+    liveLink: "https://golfandbeyondbd.com/",
+  }
 ];
 
 export default function Projects() {
@@ -211,7 +212,7 @@ function Card({
 
               <div className="flex items-center gap-4">
                 {/* GitHub Link */}
-                <motion.a
+                {/* <motion.a
                   href={githubLink}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -238,7 +239,7 @@ function Card({
                   >
                     Code
                   </span>
-                </motion.a>
+                </motion.a> */}
 
                 {/* Live Link */}
                 <motion.a
@@ -290,6 +291,5 @@ Card.propTypes = {
   progress: PropTypes.object.isRequired,
   range: PropTypes.array.isRequired,
   targetScale: PropTypes.number.isRequired,
-  githubLink: PropTypes.string.isRequired,
   liveLink: PropTypes.string.isRequired,
 };
