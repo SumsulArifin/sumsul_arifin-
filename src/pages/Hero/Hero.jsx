@@ -135,7 +135,7 @@ const profile = {
       window.removeEventListener("resize", checkResolution);
     };
   }, [code]);
-   const pdfUrl = "/Md_Sumsul_Arifin (1).pdf";
+  const pdfUrl = "/Md.SumsulArifinMCV.pdf";
 
   return (
     <>
@@ -185,17 +185,17 @@ const profile = {
                   Welcome to my universe
                 </span>
               </div>
-             
+
 
               {/* Name section */}
               <div className="relative mt-6 mb-6 sm:mb-8">
                 <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold leading-tight">
                   <SparklesText text="Hello I'm" />
-                    <span className="typing-effect gradient-text">
-                      {" "}
-                      MD. Sumsul Arifn
-                    </span>
-                
+                  <span className="typing-effect gradient-text">
+                    {" "}
+                    MD. Sumsul Arifn
+                  </span>
+
                 </h1>
                 <div className="absolute -z-10 top-1/2 -translate-y-1/2 left-1/4 w-24 sm:w-32 h-24 sm:h-32 bg-blue-500/20 rounded-full blur-2xl animate-pulse"></div>
               </div>
@@ -235,21 +235,21 @@ const profile = {
                 </a> */}
 
                 {/* Contact Button */}
-              
-                  <a
-                    href={pdfUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group relative inline-flex items-center justify-center gap-3 bg-gradient-to-r from-blue-500 to-teal-400 p-0.5 rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-[0_0_2rem_-0.5rem_#60A5FA]"
-                  >
-                     <span className="block w-full px-6 sm:px-8 py-3 sm:py-4 rounded-[11px] bg-gray-900 transition-all duration-300 group-hover:bg-gradient-to-r group-hover:from-blue-500 group-hover:to-teal-400">
+
+                <a
+                  href={pdfUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group relative inline-flex items-center justify-center gap-3 bg-gradient-to-r from-blue-500 to-teal-400 p-0.5 rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-[0_0_2rem_-0.5rem_#60A5FA]"
+                >
+                  <span className="block w-full px-6 sm:px-8 py-3 sm:py-4 rounded-[11px] bg-gray-900 transition-all duration-300 group-hover:bg-gradient-to-r group-hover:from-blue-500 group-hover:to-teal-400">
                     <span className="relative flex items-center justify-center gap-2 text-white font-medium">
                       <span>Resume</span>
                       <i className="fas fa-arrow-right transform transition-all duration-300 group-hover:translate-x-1"></i>
                     </span>
                   </span>
-                  </a>
-                
+                </a>
+
               </div>
 
               {/* Floating badges */}
