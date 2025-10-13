@@ -135,7 +135,7 @@ const profile = {
       window.removeEventListener("resize", checkResolution);
     };
   }, [code]);
-  const pdfUrl = "/Md.SumsulArifinMCV.pdf";
+  const pdfUrl = "/Md.SumsulArifin-MCV.pdf";
 
   return (
     <>
